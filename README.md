@@ -7,7 +7,7 @@ A data analytics project that explores spending behavior, savings health, mercha
 [![Tableau](https://img.shields.io/badge/Tableau-Public-E97627?style=flat-square&logo=tableau&logoColor=white)](https://public.tableau.com)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org)
 
-**[Live Dashboard](YOUR_TABLEAU_URL_HERE)** · **[Findings Report](findings.md)** · **[EDA Notebook](finance_eda.ipynb)**
+**[Live Dashboard](https://public.tableau.com/app/profile/jayansh.jain/viz/PersonalFinanceIntelligenceDashboard/Dashboard1?publish=yes)** · **[Findings Report](findings.md)** · **[EDA Notebook](finance_eda.ipynb)**
 
 ---
 
