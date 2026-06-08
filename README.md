@@ -27,19 +27,16 @@ The analysis answers six business questions:
 
 ## Architecture
 
-```
-  Dataset Generation          Storage             Analysis              Output
- ┌──────────────────┐   ┌───────────────┐   ┌─────────────────┐   ┌──────────────────┐
- │  Python Script   │──>│  CSV Files    │──>│  PostgreSQL     │──>│  Tableau Public   │
- │  500 users       │   │  users.csv    │   │  (Supabase)     │   │  5-View Dashboard │
- │  50K transactions│   │  txns.csv     │   │  6 SQL Queries  │   └────────┬─────────┘
- │  85 merchants    │   │  merchants.csv│   └─────────────────┘            │
- └──────────────────┘   └───────┬───────┘                                  v
-                                │           ┌─────────────────┐   ┌──────────────────┐
-                                └──────────>│  Jupyter / Colab│──>│  Findings Report │
-                                            │  Pandas + Matplotlib  │  Insights +      │
-                                            │  EDA + Z-scores │   │  Recommendations │
-                                            └─────────────────┘   └──────────────────┘
+```mermaid
+flowchart LR
+    A["Python\nDataset Generator"] --> B["CSV Files\nusers / transactions\nmerchants"]
+    B --> C["PostgreSQL\n(Supabase)"]
+    B --> D["Jupyter Notebook\nPandas + Matplotlib"]
+    C --> E["SQL Analysis\n6 Queries"]
+    D --> F["EDA Outputs\nCharts + Stats"]
+    E --> G["Tableau Public\n5-View Dashboard"]
+    F --> H["Findings Report"]
+    G --> H
 ```
 
 ---
