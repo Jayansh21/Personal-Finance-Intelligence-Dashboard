@@ -1,0 +1,86 @@
+merchant_id,merchant_name,category
+1,Narayana Health,Healthcare
+2,Reliance Digital,Shopping
+3,Ola,Travel
+4,Amazon,Shopping
+5,Tata Capital EMI,EMI
+6,Haldiram's,Food
+7,Chai Point,Food
+8,Starbucks,Food
+9,HDFC Bank EMI,EMI
+10,Air India,Travel
+11,Google One,Subscriptions
+12,Manipal Hospital,Healthcare
+13,Cult.fit,Healthcare
+14,IKEA,Shopping
+15,Bajaj Finserv EMI,EMI
+16,Axis Bank EMI,EMI
+17,Hotstar,Subscriptions
+18,MakeMyTrip,Travel
+19,Coursera,Subscriptions
+20,Domino's,Food
+21,Pizza Hut,Food
+22,Barbeque Nation,Food
+23,Snapdeal,Shopping
+24,MedPlus,Healthcare
+25,Ajio,Shopping
+26,Practo,Healthcare
+27,IndusInd EMI,EMI
+28,Nykaa,Shopping
+29,KFC,Food
+30,RedBus,Travel
+31,Uber,Travel
+32,Zomato,Food
+33,Freshmenu,Food
+34,Apollo Pharmacy,Healthcare
+35,Thyrocare,Healthcare
+36,Burger King,Food
+37,Fortis,Healthcare
+38,PharmEasy,Healthcare
+39,IndiGo,Travel
+40,BigBasket,Shopping
+41,Baskin Robbins,Food
+42,Audible,Subscriptions
+43,H&M,Shopping
+44,McDonald's,Food
+45,ICICI EMI,EMI
+46,ixigo,Travel
+47,Dunkin' Donuts,Food
+48,Tata CLiQ,Shopping
+49,SBI Card EMI,EMI
+50,Dr. Lal PathLabs,Healthcare
+51,IRCTC,Travel
+52,Zara,Shopping
+53,Max Healthcare,Healthcare
+54,Kotak EMI,EMI
+55,Yes Bank EMI,EMI
+56,iCloud,Subscriptions
+57,Apollo 24|7,Healthcare
+58,Swiggy,Food
+59,Rapido,Travel
+60,Croma,Shopping
+61,Medlife,Healthcare
+62,Netmeds,Healthcare
+63,SonyLIV,Subscriptions
+64,Meesho,Shopping
+65,SpiceJet,Travel
+66,Subway,Food
+67,EaseMyTrip,Travel
+68,Myntra,Shopping
+69,LinkedIn Premium,Subscriptions
+70,Zee5,Subscriptions
+71,YouTube Premium,Subscriptions
+72,Flipkart,Shopping
+73,Spotify,Subscriptions
+74,Cleartrip,Travel
+75,GoFirst,Travel
+76,Capital First EMI,EMI
+77,Microsoft 365,Subscriptions
+78,1mg,Healthcare
+79,Decathlon,Shopping
+80,Apple Music,Subscriptions
+81,Amazon Prime,Subscriptions
+82,Yatra,Travel
+83,Adobe CC,Subscriptions
+84,Vistara,Travel
+85,Netflix,Subscriptions
