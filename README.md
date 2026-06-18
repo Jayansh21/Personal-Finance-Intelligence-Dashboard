@@ -7,7 +7,7 @@ A data analytics project that explores spending behavior, savings health, mercha
 [![Tableau](https://img.shields.io/badge/Tableau-Public-E97627?style=flat-square&logo=tableau&logoColor=white)](https://public.tableau.com)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org)
 
-**[Live Dashboard](https://public.tableau.com/app/profile/jayansh.jain/viz/PersonalFinanceIntelligenceDashboard/Dashboard1?publish=yes)** · **[Findings Report](findings.md)** · **[EDA Notebook](finance_eda.ipynb)**
+**[Live Dashboard](https://public.tableau.com/app/profile/jayansh.jain/viz/PersonalFinanceIntelligenceDashboard/ExecutiveOverview)** · **[Findings Report](findings.md)** · **[EDA Notebook](finance_eda.ipynb)**
 
 ---
 
@@ -34,7 +34,7 @@ flowchart LR
     B --> D["Jupyter Notebook\nPandas + Matplotlib"]
     C --> E["SQL Analysis\n6 Queries"]
     D --> F["EDA Outputs\nCharts + Stats"]
-    E --> G["Tableau Public\n5-View Dashboard"]
+    E --> G["Tableau Public\n3-Tab Interactive Dashboard"]
     F --> H["Findings Report"]
     G --> H
 ```
@@ -57,17 +57,19 @@ Detailed numbers, methodology, and recommendations are in the [findings report](
 
 ## Sample Outputs
 
-#### Monthly Spending Trend & MoM Growth
-![Monthly spend trend with area chart and month-over-month percentage change](images/mom_trend.png)
+To ensure a clean, professional, and clutter-free experience, the interactive Tableau workbook is structured into **three dedicated dashboard tabs**:
 
-#### Spending Distribution by Category
-![Category distribution across total spend, transaction share, and average transaction size](images/category_distribution.png)
+#### 📅 Tab 1: Executive Overview
+*Surfaces core KPIs, monthly growth trends, category breakdowns, and top merchants with ample breathing room.*
+![Dashboard Tab 1 - Executive Overview](images/overview_tab.png)
 
-#### Cohort Retention Heatmap
-![Cohort heatmap showing average spend and active users by join month over time](images/cohort_heatmap.png)
+#### 🛡️ Tab 2: Savings Health & Demographics
+*Visualizes savings rate segmentation (Healthy vs. Overspending) alongside city-level spend volume.*
+![Dashboard Tab 2 - Savings Health & Demographics](images/savings_tab.png)
 
-#### Anomaly Detection (Z-Score)
-![Anomaly detection showing Z-score distribution, flagged users, and spending comparisons](images/anomaly_detection.png)
+#### 📈 Tab 3: Advanced Analytics
+*Displays the interactive user cohort spend retention heatmap and the fraud-adjacent anomaly detection logs.*
+![Dashboard Tab 3 - Advanced Analytics](images/analytics_tab.png)
 
 ---
 
@@ -89,8 +91,9 @@ personal-finance-intelligence/
 │   ├── generate_dataset.py       # Dataset generator (Python stdlib, no dependencies)
 │   └── extract_merchants.py      # Merchant extraction from transaction data
 │
-├── images/                       # EDA charts + SQL query result screenshots
+├── images/                       # Dashboard screenshots, EDA charts, and SQL outputs
 │
+├── Personal Finance Intelligence Dashboard.twbx # Tableau Packaged Workbook (offline layout + data)
 ├── finance_eda.ipynb             # Exploratory data analysis notebook
 ├── findings.md                   # Analysis findings and recommendations
 ├── .gitignore
@@ -107,7 +110,7 @@ personal-finance-intelligence/
 | Database | PostgreSQL via Supabase | Normalized schema with 3 tables, 8 indexes, referential integrity |
 | SQL analysis | 6 custom queries | Window functions (LAG), CTEs, STDDEV-based anomaly detection, cohort grouping |
 | Exploratory analysis | Pandas, NumPy, Matplotlib, Seaborn | Distribution plots, cohort heatmaps, Z-score flagging |
-| Visualization | Tableau Public | 5-view interactive dashboard with LOD expressions and cross-filtering |
+| Visualization | Tableau Public | 3-tab interactive dashboard (Overview, Savings Profile, Advanced Analytics) with dynamic filters and tooltips |
 | Anomaly method | Z-score (>2σ) | Flags monthly spend deviating >2 standard deviations from user baseline |
 
 ---

@@ -10,6 +10,12 @@
 
 This report summarizes key findings from a 12-month analysis of **500 users** and **50,000 transactions** across 6 spending categories (June 2025 – May 2026). The analysis covers spending trends, savings health, merchant concentration, cohort behavior, and anomaly detection.
 
+> [!NOTE]
+> All findings presented below can be interactively explored on the **[Live Tableau Dashboard](https://public.tableau.com/app/profile/jayansh.jain/viz/PersonalFinanceIntelligenceDashboard/ExecutiveOverview)**, which is organized into three dedicated tabs for clarity and readability:
+> * **Tab 1: Executive Overview** (General trends, category splits, and top merchants)
+> * **Tab 2: Savings Health & Demographics** (Savings segments and city-level spend distribution)
+> * **Tab 3: Advanced Analytics** (Cohort spend retention and statistical anomaly logs)
+
 ---
 
 ## Key Findings
